@@ -43,16 +43,19 @@ Set the pin values as you have connected the sensor.
 
 ### Ethernet
 
+#### Polling
 The URI /sensor will invoke and return the current dust value from the sharp sensor
-Every 60 seconds, the arduino will send a TCP packet to the forward address you have configured on the port you have configured. you can use https://github.com/unixunion/arduino-wsgrapher as a server
+
+#### Pushing
+Every 60 seconds, the arduino will send a TCP packet to the forward address:port you have configured. you can use https://github.com/unixunion/arduino-wsgrapher as a server, see the _tcp socket_ example in wsgrapher README.
 
 ### Serial
 
-If you are using the simple sketch, you will use serial to read the values. wsgrapher can read the from serial too!
+If you are using the simple sketch without Ethernet, you need to use serial to read the values. wsgrapher can read the from serial too! see the _serial port_ example in wsgrapher README.
 
-## HTML Graphing
+## HTML Graphing with wsgrapher
 
-You can deploy https://github.com/unixunion/arduino-wsgrapher on a raspberrypi or something and use that to either plot the data from network or serial port.
+You can deploy https://github.com/unixunion/arduino-wsgrapher on a raspberrypi and use that to either plot the data from network or serial port.
 
 simply clone the repo, then:
 
