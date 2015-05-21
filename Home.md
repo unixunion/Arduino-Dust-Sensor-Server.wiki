@@ -15,12 +15,12 @@
 ![](https://raw.githubusercontent.com/unixunion/Arduino-Dust-Sensor-Server/master/wiki/circuit.gif)
 
 
-Sharp pin 1 (V-LED)   => 5V (connected to 150ohm resister)
-Sharp pin 2 (LED-GND) => Arduino GND pin
-Sharp pin 3 (LED)     => Arduino pin 2
-Sharp pin 4 (S-GND)   => Arduino GND pin
-Sharp pin 5 (Vo)      => Arduino A0 pin
-Sharp pin 6 (Vcc)     => 5V
+    Sharp pin 1 (V-LED)   => 5V (connected to 150ohm resister)
+    Sharp pin 2 (LED-GND) => Arduino GND pin
+    Sharp pin 3 (LED)     => Arduino pin 2
+    Sharp pin 4 (S-GND)   => Arduino GND pin
+    Sharp pin 5 (Vo)      => Arduino A0 pin
+    Sharp pin 6 (Vcc)     => 5V
 
 ## Firmware
 
