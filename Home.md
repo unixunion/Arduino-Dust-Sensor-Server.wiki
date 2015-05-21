@@ -24,29 +24,43 @@
 
 ## Firmware
 
-Flash the Arduino Dust Sensor sketch
+Flash the Arduino Dust Sensor sketch OR if you don't have the ethernet shield, see: https://gist.github.com/unixunion/83d95b283aa9ac040fb6
 
-## Configure Ethernet Shield
+## Configure for Ethernet
 
 If you have the ethernet shield, you can use the webui to configure the device. 
 The default IP is 10.0.0.99, aim your browser at it and configure as desired.
 
-## Configure Without Ethernet Shield
+Set the dust values as you have connected the sensor.
+
+## Configure for Serial only
 
 If you don't have the ethernet shield, you can use this simpler sketch like: https://gist.github.com/unixunion/83d95b283aa9ac040fb6
+
+Set the pin values as you have connected the sensor.
 
 ## Sensor Reading
 
 ### Ethernet
 
 The URI /sensor will invoke and return the current dust value from the sharp sensor
+Every 60 seconds, the arduino will send a TCP packet to the forward address you have configured on the port you have configured. you can use https://github.com/unixunion/arduino-wsgrapher as a server
 
 ### Serial
 
-If you are using the simple sketch, you will use serial to read the values.
+If you are using the simple sketch, you will use serial to read the values. wsgrapher can read the from serial too!
 
 ## HTML Graphing
 
 You can deploy https://github.com/unixunion/arduino-wsgrapher on a raspberrypi or something and use that to either plot the data from network or serial port.
 
-See wsgrapher's readme for more info.
+simply clone the repo, then:
+
+```
+# create a new python virtual environment
+virtualenv ~/py27
+# install dependencies
+pip install flask flask-socketio watchdog pyserial
+```
+
+See wsgrapher's readme for more info on running.
